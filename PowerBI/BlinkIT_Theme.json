@@ -1,0 +1,19 @@
+{
+  "name": "BlinkIT Grocery",
+  "dataColors": [
+    "#157F7B",
+    "#238348",
+    "#F4C945",
+    "#5EA8A3",
+    "#3E6B5B",
+    "#E1A345",
+    "#667783",
+    "#A5B86A"
+  ],
+  "background": "#F7F8F5",
+  "foreground": "#24323A",
+  "tableAccent": "#157F7B",
+  "good": "#238348",
+  "neutral": "#F4C945",
+  "bad": "#B24A43"
+}

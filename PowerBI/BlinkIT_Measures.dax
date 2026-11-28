@@ -1,0 +1,17 @@
+// DAX measures on the cleaned 'BlinkIT Grocery Data' table
+// matching PowerBI/BlinkIT_Grocery_Sales_Analysis.pbix.
+
+Total Sales =
+SUM ( 'BlinkIT Grocery Data'[Sales] )
+
+Average Sales per Record =
+AVERAGE ( 'BlinkIT Grocery Data'[Sales] )
+
+Unique Products =
+DISTINCTCOUNT ( 'BlinkIT Grocery Data'[Item Identifier] )
+
+Outlet Count =
+DISTINCTCOUNT ( 'BlinkIT Grocery Data'[Outlet Identifier] )
+
+Average Rating =
+AVERAGE ( 'BlinkIT Grocery Data'[Rating] )
